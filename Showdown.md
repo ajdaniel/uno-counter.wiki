@@ -20,6 +20,12 @@ The showdown continues after Deny. The player in the showdown who didn't call "D
 
 After a counter is played, a showdown can continue when any player lays a Donkey Kong equivalent card and calls "Donkey Kong!". If the player who calls "Donkey Kong" is not a player currently in the showdown, they must name a player in the showdown to "Donkey Kong" with, and they enter the showdown solely with the named player. This adds an additional two cards to the penalty, and the showdown can continue once more. The named player must then "Deny" or else pick up the penalty. The showdown can continue indefinitely so long as the players involved in the showdown continue the trend of "Deny", "Counter", "Donkey Kong".
 
+## Level 4 - Free For All
+
+After a Donkey Kong is played, but before either the next deny is played or the active player admits defeat by starting to pick up their penalty, any player in the game may play a Donkey Kong equivalent card and call "Free For All!"
+
+A limit of three Free For All cards are permitted after each Donkey Kong. If the next deny is played before three Free For All cards have been played, then no more Free For All cards may be played until after the next Donkey Kong.
+
 # Varients
 Double Up
 
