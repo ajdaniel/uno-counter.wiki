@@ -1,0 +1,1 @@
+UNO is TM Mattel. All additional rules are open for re-use
