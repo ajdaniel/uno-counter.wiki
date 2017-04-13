@@ -23,3 +23,6 @@ When a "Donkey Kong" is played the person with the most lifelines becomes the ot
 
 ## Lifelines Sagittarius
 This one is not actually an Xbox model, but it was the next star-sign when a new level was needed. This introduces resurrection, so that if a player is out of the game through winning, but they have the most lifelines on the table when a "Donkey Kong" is played, then they can be brought back into the game to continue in the Showdown.
+
+# Plus Cards
+Rules involving lifelines also introduce an extra consideration for when a +2 or +4 card is played. If one of these plus cards is played during a showdown then, instead of picking up, the next person in play order can use a lifeline to 'deny' the plus card pickup. If they don't have any lifelines, they must pick up the plus card penalty. After this has been resolved the next person to play is the next person whose turn it was meant to be in the showdown. They must then play a 'counter' or pick up.
