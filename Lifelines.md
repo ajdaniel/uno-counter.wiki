@@ -18,7 +18,7 @@ When a "1" is played you may move up to one lifeline on the table from any playe
 ## Lifelines One S
 Introduces "4K" mode (video streaming and Blu-ray only). This Ultra HD-enhanced version alters the number of lifelines awarded to the winner of a Showdown; for every fourth card added to the Showdown penalty the winner receives an additional lifeline (e.g. for a 15 card penalty the winner gets 4 cards, for a 16 card penalty they get 5 cards).
 
-## Lifelines (Project) Scorpio
+## Lifelines One X (formerly Scorpio)
 When a "Donkey Kong" is played the person with the most lifelines becomes the other player in the Showdown (in addition to whoever played the Donkey Kong). If this position is joint then the player who played the Donkey Kong may select which of the eligible people will join them in the Showdown.
 
 ## Lifelines Sagittarius
